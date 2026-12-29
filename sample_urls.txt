@@ -1,0 +1,19 @@
+# Sample URLs for Testing PhishGuard
+# One URL per line
+
+# Legitimate URLs
+https://www.google.com
+https://github.com
+https://www.wikipedia.org
+https://stackoverflow.com
+https://www.amazon.com
+
+# Suspicious/Phishing-like URLs (for testing - may or may not be actual phishing)
+http://secure-login-verify.suspicious.com/account/update
+http://paypal-security-check.xyz/confirm
+http://192.168.1.1/admin
+https://bit.ly/abc123
+http://banking-update-required.tk/signin
+http://account-locked-amazon.ml/verify
+http://click-here-now-urgent.info/login
+http://free-iphone-winner.biz/claim
