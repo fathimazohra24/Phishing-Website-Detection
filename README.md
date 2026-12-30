@@ -295,9 +295,7 @@ Bayesian optimisation finds good hyperparameters in 50 trials vs the thousands r
 
 ## Built By
 
-**Syed Mohammad Rahil** — Feature engineering, model training, FastAPI API design, SHAP integration, deployment
-
-[GitHub](https://github.com/YSRaahil) · [LinkedIn](https://linkedin.com/in/syed-mohammad-rahil)
+**Fathima Zohra Shaik** — Feature engineering, model training, FastAPI API design, SHAP integration, deployment
 
 ---
 
